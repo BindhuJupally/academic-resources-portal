@@ -1,0 +1,34 @@
+.letter-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 600;
+  user-select: none;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.letter-avatar-small {
+  width: 18px;
+  height: 18px;
+  font-size: 9px;
+}
+
+.letter-avatar-medium {
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+}
+
+.letter-avatar-large {
+  width: 54px;
+  height: 54px;
+  font-size: 27px;
+}
+
+.letter-avatar-xlarge {
+  width: 72px;
+  height: 72px;
+  font-size: 36px;
+}

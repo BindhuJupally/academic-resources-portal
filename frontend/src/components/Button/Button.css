@@ -1,0 +1,202 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: inherit;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  outline: none;
+}
+
+/* Sizes */
+.button-sm {
+  height: 34px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+.button-md {
+  height: 42px;
+  padding: 0 20px;
+  font-size: 15px;
+}
+
+.button-lg {
+  height: 48px;
+  padding: 0 24px;
+  font-size: 16px;
+}
+
+/* Primary variant */
+.button-primary {
+  background-color: #007bff;
+  color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.button-primary:hover:not(.button-disabled) {
+  background-color: #0056b3;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.button-primary:active:not(.button-disabled) {
+  background-color: #004085;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Secondary variant */
+.button-secondary {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.button-secondary:hover:not(.button-disabled) {
+  background-color: #e0e0e0;
+  border-color: #ccc;
+}
+
+.button-secondary:active:not(.button-disabled) {
+  background-color: #d0d0d0;
+}
+
+/* Danger variant */
+.button-danger {
+  background-color: #ef4444;
+  color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.button-danger:hover:not(.button-disabled) {
+  background-color: #dc2626;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.button-danger:active:not(.button-disabled) {
+  background-color: #b91c1c;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Ghost variant (transparent) */
+.button-ghost {
+  background: none;
+  color: #333;
+  border: 1px solid transparent;
+  padding: 8px 12px;
+}
+
+.button-ghost:hover:not(.button-disabled) {
+  background-color: #f5f5f5;
+}
+
+.button-ghost:active:not(.button-disabled) {
+  background-color: #ebebeb;
+}
+
+/* Navigation variant */
+.button-nav {
+  background: none;
+  border: none;
+  color: #000;
+  padding: 6px 10px;
+  font-size: 15px;
+  position: relative;
+  margin: 10px 0px;
+}
+
+.button-nav:hover:not(.button-disabled) {
+  text-decoration: underline;
+}
+
+.button-nav.nav-active {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Google Login variant */
+.button-google-login {
+  background: white;
+  border: 1px solid #dadce0;
+  color: #3c4043;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 24px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.button-google-login:hover:not(.button-disabled) {
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  border-color: #dadce0;
+}
+
+.button-google-login:active:not(.button-disabled) {
+  background-color: #f1f3f4;
+}
+
+/* Close/Icon variant */
+.button-close {
+  background: none;
+  border: none;
+  color: #666;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.button-close:hover:not(.button-disabled) {
+  background-color: #f0f0f0;
+  border-radius: 4px;
+}
+
+/* Filter button variant */
+.button-filter {
+  background-color: #667eea;
+  color: white;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+  white-space: nowrap;
+  padding: 6px 18px 6px 12px;
+  height: 32px;
+}
+
+.button-filter:hover:not(.button-disabled) {
+  background-color: #5568d3;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+}
+
+.button-filter:active:not(.button-disabled) {
+  background-color: #4554b5;
+}
+
+/* Disabled state */
+.button-disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Full width */
+.button-full-width {
+  width: 100%;
+}
+
+/* Icon styling */
+.button-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-icon svg {
+  width: 20px;
+  height: 20px;
+}
