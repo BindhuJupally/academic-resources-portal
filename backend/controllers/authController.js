@@ -78,7 +78,7 @@ export const getToken = async (req, res) => {
       maxAge: config.tokenExpiration * 1000,
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
-      sameSite: 'none',
+      sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax',
     });
 
     res.json({ user });
@@ -109,7 +109,7 @@ export const checkLoggedIn = async (req, res) => {
       maxAge: config.tokenExpiration * 1000,
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
-      sameSite: 'Lax',
+      sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax',
     });
 
     res.json({ loggedIn: true, user });
@@ -122,7 +122,7 @@ export const logout = (_, res) => {
   res
     .clearCookie('token', {
       secure: process.env.NODE_ENV === 'production',
-      sameSite: 'Lax',
+      sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax',
     })
     .json({ message: 'Logged out' });
 };
